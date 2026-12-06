@@ -1,0 +1,33 @@
+{
+  "_comment": "Per-build storefront 3 (the clothing store) configuration. Run build_storefronts.py after editing. Build ids are compared by their first 8 characters (YYYYMMDD) because '20250718.01' is not an integer.",
+  "storefront": 3,
+  "margin_days": 14,
+  "builds": {
+    "20230414": {
+      "date": "2023-04-14",
+      "base": "sf3.json",
+      "include_undated_legacy_only": false,
+      "exclude_purchasable_ids": [],
+      "include_purchasable_ids": []
+    },
+    "20240105": {
+      "date": "2024-01-05",
+      "base": "sf3.json",
+      "include_undated_legacy_only": true,
+      "exclude_purchasable_ids": [],
+      "include_purchasable_ids": []
+    },
+    "20250718.01": {
+      "date": "2025-07-18",
+      "base": "sf3-2025.json",
+      "exclude_purchasable_ids": [],
+      "include_purchasable_ids": []
+    },
+    "20260323.14": {
+      "date": "2026-03-23",
+      "base": "sf3-2025.json",
+      "exclude_purchasable_ids": [],
+      "include_purchasable_ids": []
+    }
+  }
+}

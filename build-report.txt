@@ -1,0 +1,19 @@
+20230414  (2023-04-14, base sf3.json, cutoff 2023-03-31)
+  1738 of 2699 items kept -> sf3-20230414.json
+  kept by type: {'consumable': 30, 'avatar': 1708}
+  decisions: {'dropped: undated legacy-only': 715, 'dropped: newer than build': 246}
+
+20240105  (2024-01-05, base sf3.json, cutoff 2023-12-22)
+  2466 of 2699 items kept -> sf3-20240105.json
+  kept by type: {'consumable': 30, 'name': 5, 'avatar': 2431}
+  decisions: {'kept: undated legacy-only': 715, 'dropped: newer than build': 233}
+
+20250718.01  (2025-07-18, base sf3-2025.json, cutoff 2025-07-04)
+  2985 of 3542 items kept -> sf3-20250718.01.json
+  kept by type: {'avatar': 2468, 'equip': 93, 'consumable': 104, 'name': 320}
+  decisions: {'dropped: newer than build': 557}
+
+20260323.14  (2026-03-23, base sf3-2025.json, cutoff 2026-03-09)
+  3541 of 3542 items kept -> sf3-20260323.14.json
+  kept by type: {'avatar': 2520, 'equip': 284, 'consumable': 221, 'name': 516}
+  decisions: {'dropped: newer than build': 1}
